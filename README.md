@@ -25,6 +25,10 @@ Unsortiert
 Man Plant die 423er zu ersetzen und will im Rahmen eines neuen Verkehrsvertrages neue Fahrzeuge anschaffen
 
 [Unterlagen des Verbands Region Stuttgart dazu](https://region-stuttgart.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZXUtgJlWj2wA4Wo9M5K41YU)
+[Designbuch](https://region-stuttgart.ratsinfomanagement.net/sdnetrim/UGhVM0hpd2NXNFdFcExjZfYErCPmoug-ywFaE4BnojQGmB-zdO233tZxpG7cOgth/Designbuch_zum_Wettbewerbsverfahren.pdf)
+
+Auch wenn es sich nur um einen Entwurf handelt, ist eine gewisse Ähnlichkeit zu den [Siemens Mireo City](https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/DB-investiert-fuer-die-S-Bahn-Rhein-Main-in-105-neue-S-Bahnen-von-Siemens-14117596)
+erkennbar.
 
 ## Neue S-Bahn Projekte 
 
